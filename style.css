@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Pretendard:wght@400;700&display=swap');
+html, body {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  font-family: 'Pretendard', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100%;
+  text-align: center;
+}
+.title {
+  font-size: 1.2rem;
+  color: #444;
+  margin-bottom: 0.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+}
+.dday {
+  font-size: clamp(2rem, 6vw, 3rem);
+  font-weight: 700;
+  color: #e63946;
+  line-height: 1.2;
+}
